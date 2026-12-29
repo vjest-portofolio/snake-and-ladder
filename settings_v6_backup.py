@@ -1,5 +1,0 @@
-WIDTH = 700
-HEIGHT = 700
-GAME_TITLE = "Snake and Ladder"
-BACKGROUND = (255, 255, 255)
-FPS = 60
